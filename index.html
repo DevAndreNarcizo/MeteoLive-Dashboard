@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeteoLive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <h1>MeteoLive Dashboard</h1>
+        <p>Previsão do tempo em tempo real e visualização de dados</p>
+    </header>
+    <main class="dashboard">
+        <section class="search-box" role="search" aria-label="Busca por cidade">
+            <input type="text" id="city-input" placeholder="Digite a cidade..." aria-label="Digite o nome da cidade">
+            <button id="search-btn" aria-label="Buscar clima">Buscar</button>
+        </section>
+        <section class="current-weather" id="current-weather" role="region" aria-live="polite">
+            <!-- Clima atual será inserido aqui -->
+        </section>
+        <section class="forecast" id="forecast" role="region" aria-live="polite">
+            <!-- Previsão de 5 dias será inserida aqui -->
+        </section>
+    </main>
+    <footer>
+        <p>Desenvolvido por André Narcizo - © 2025</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
